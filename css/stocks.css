@@ -21,3 +21,37 @@ body {
 .hidden {
     display: none;
 }
+
+.quote-list {
+    height: 7.65lh;
+    overflow: scroll;
+    
+    padding: 0;
+    margin-block-start: 2em;
+    list-style: none;
+}
+
+.quote-list li {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+
+    max-width: 40vw;
+    margin: 0 auto;
+}
+
+.quote-list li:nth-child(odd) {
+    background-color: var(--clr-light);
+    color: var(--clr-dark);
+}
+
+.chart {
+    max-width: 80vw;
+    min-height: 300px;
+
+    margin: 100px auto 0;
+}
+
+.loader {
+    margin: 100px;
+}

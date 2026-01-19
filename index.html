@@ -14,6 +14,21 @@
             name="symbol" type="search"
             list="symbols" placeholder="Pick a stock" />
 
+        <section class="quotes hidden">
+            <ul class="quote-list"></ul>
+            <section class="chart">
+                <canvas></canvas>
+            </section>
+        </section>
+
+        <section class="no-results hidden">
+            <h2>No Results</h2>
+        </section>
+
+        <section class="loader hidden">
+            <img src="img/loader.svg">
+        </section>
+
 		<datalist id="symbols">
 			<option value="AMZN" label="Amazon"></option>
 			<option value="TSLA" label="Tesla"></option>
@@ -26,6 +41,7 @@
 
 		<script src="js/services/util.service.js"></script>
 		<script src="js/services/ajax.service.js"></script>
+		<script src="js/services/quotes.service.js"></script>
 
 		<script src="js/mr-stocks.controller.js"></script>
 	</body>
