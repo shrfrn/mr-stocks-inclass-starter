@@ -15,11 +15,12 @@ function getRandomIntInclusive(min, max) {
 	return Math.floor(Math.random() * (max - min + 1)) + min // The maximum is inclusive and the minimum is inclusive
 }
 
-// Returns a function, that, as long as it continues to be invoked, will not
-// be triggered. The function will be called after it stops being called for
-// `wait` milliseconds.
+// Returns a function that, as long as it continues to be invoked, 
+// will not be triggered. 
+// The function will be called after it stops being called for
+// `delay` milliseconds.
 
-function debounce(func, delay) {
+function debounce(func, delay = 300) {
 	var timeoutId
 
 	return (...args) => {
